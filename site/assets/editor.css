@@ -1,0 +1,37 @@
+.editor{padding-block:42px 80px}
+.editor-intro{margin-bottom:29px}
+.editor h1{font-size:clamp(46px,7vw,85px);letter-spacing:-.04em;margin:8px 0 13px}
+.editor-intro>p:last-child{max-width:68ch;color:var(--quiet)}
+.editor-grid{display:grid;grid-template-columns:205px minmax(0,1fr);gap:28px;align-items:start}
+.editor-menu{display:grid;gap:4px}
+.editor-menu button,.record,.outline,.minor{background:none;color:var(--ink);border:0;text-align:left;padding:9px 12px}
+.editor-menu button:hover,.editor-menu button[aria-current]{background:#e5ddcf}
+.editor-menu button[aria-current]{font-weight:650}
+.admin-section{font-size:36px;margin:0 0 14px}
+.panel{border:1px solid var(--line);background:#faf7f0;padding:clamp(14px,3vw,30px)}
+.edit-actions,.edit-heading{display:flex;flex-wrap:wrap;align-items:center;gap:9px}
+.edit-heading{justify-content:space-between;margin-bottom:12px}
+.edit-heading h2{font-size:32px}
+.top-actions{padding-bottom:14px;border-bottom:1px solid var(--line)}
+.editor .primary,.outline{padding:9px 13px;min-height:43px}
+.outline{border:1px solid #a5a89a}
+.outline:hover,.minor:hover,.record:hover{background:#eee7da}
+.minor{color:var(--clay);text-decoration:underline;text-underline-offset:4px}
+#edit-status{color:#315b46;padding:14px 0;min-height:45px}
+#edit-status.error{color:#a33223}
+.field{margin:10px 0 15px}
+.field label{display:block;font-weight:580}
+.field small,fieldset small{display:block;color:var(--quiet);margin:4px 0 8px}
+.field :is(input,select,textarea):not([type="file"]){display:block;width:100%;border:1px solid #aaa99a;background:#fffefb;color:var(--ink);border-radius:0;padding:8px 10px;margin-top:4px}
+.field textarea{resize:vertical}
+.field input[type="file"]{max-width:100%;font-size:14px}
+.import-text{margin-top:-8px;font-size:13px}
+.file-thumb{max-height:125px;margin:12px 0 3px}
+.checkbox{display:flex;gap:7px;margin:10px 0}
+fieldset{border:1px solid var(--line);min-width:0;margin:0 0 17px;padding:5px 13px 13px}
+legend{font-weight:600}
+.nested{background:#f3eee4}
+.records{display:grid;margin-top:18px}
+.record{border-top:1px solid var(--line);display:grid}
+.record span{font-size:13px;color:var(--quiet)}
+@media(max-width:720px){.editor-grid{grid-template-columns:1fr;gap:12px}.editor-menu{display:flex;flex-wrap:wrap}.editor-menu button{border:1px solid var(--line)}}
